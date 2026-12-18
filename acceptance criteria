@@ -1,0 +1,35 @@
+Accepstance Critera (Given-when-then Framework)
+user Story 1:User Registration
+Given: The patient is on the registration page
+When: The patient enters valid details and clicks the Register button
+Then: The system should create a new patient account successfull
+
+User Story 2: User Login
+User Story: As a patient, I want to log in so that I can access my account.
+- Given: The patient has a registered account.
+- When: The patient enters a valid username and password.
+- Then: The system should allow the patient to log in successfully.
+
+User Story 3: Search Doctor
+User Story: As a patient, I want to search for doctors by specialization or area.
+- Given: The patient is on the doctor search page.
+- When: The patient enters a specialization or area.
+- Then: The system should display a list of matching doctors.
+
+User Story 4: View Doctor Details
+User Story: As a patient, I want to view doctor details so that I can choose a suitable doctor.
+- Given: The patient has searched for doctors.
+- When: The patient selects a doctor.
+- Then: The system should display the doctor's name, specialization, experience, availability and contact details.
+
+User Story 5: Book Appointment
+User Story: As a patient, I want to book an appointment with a doctor.
+- Given: The patient has selected an available doctor.
+- When: The patient selects a date and time and clicks the Book Appointment button.
+- Then: The system should confirm the appointment and save its details.
+
+User Story 6: Cancel Appointment
+User Story: As a patient, I want to cancel my appointment if I cannot attend.
+- Given: The patient has an existing appointment.
+- When: The patient clicks the Cancel Appointment button.
+- Then: The system should cancel the appointment and update its status.
